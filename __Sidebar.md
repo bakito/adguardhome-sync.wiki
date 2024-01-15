@@ -3,6 +3,7 @@
 ## Guides
 
 * __[FAQ](FAQ)__
+* __[Deprecations](Deprecations)__
 
 ## Docker Images
 

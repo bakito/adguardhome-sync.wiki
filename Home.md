@@ -2,4 +2,11 @@
 
 Welcome to the AdGuard Home Sync wiki!
 
-Here you can find the [FAQ](FAQ).
+## Guides
+
+* __[FAQ](FAQ)__
+* __[Deprecations](Deprecations)__
+
+## Docker Images
+
+* __[GitHub](https://github.com/bakito/adguardhome-sync/pkgs/container/adguardhome-sync)__
