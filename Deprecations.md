@@ -2,7 +2,7 @@
 
 ## Deprecation of Environment Variables as of v0.6.0
 
-If multiple replicas are used, __only numbered__ (`REPLICA#_`) variables are considered.
+If multiple replicas are used, __only numbered__ (`REPLICA#_`) variables can be considered.
 
 The following environment variables have been deprecated and replaced with better readable ones:
 Deprecated variables are still supported but will be logged as warning.
