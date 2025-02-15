@@ -28,3 +28,8 @@ for [variable interpolation](https://github.com/compose-spec/compose-spec/blob/m
 in passwords need to be escaped with a second `$` sign.
 
 If the password is: `my$ecret` it has to be used in docker-compose env var as `my$$ecret`
+
+## Sync statistics
+
+Statistics can not be synced between the instances managed by adguardhome-sync.
+Adguardhome-sync provides a consolidated statistics dashboard if the API and metrics are enabled.
