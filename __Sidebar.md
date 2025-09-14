@@ -3,6 +3,9 @@
 ## Guides
 
 * __[FAQ](FAQ)__
+* Integrations
+    * [Kubernetes](Integrations-k8s)
+    * [Homepage](Integrations-Homepage)
 * __[Deprecations](Deprecations)__
 
 ## Docker Images
