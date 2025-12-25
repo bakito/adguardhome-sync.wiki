@@ -8,6 +8,7 @@ Welcome to the AdGuard Home Sync wiki!
 * Integrations
     * [Kubernetes](Integrations-k8s)
     * [Homepage](Integrations-Homepage)
+    * [GL.iNet Routers with OpenWRT](Integration-GL.iNet)
 
 ## Docker Images
 
