@@ -6,6 +6,8 @@
 * Integrations
     * [Kubernetes](Integrations-k8s)
     * [Homepage](Integrations-Homepage)
+    * [GL.iNet Routers with OpenWRT](Integration‐GL.iNet)
+    * [Running in Docker on MacVLANs](Integrations-docker-macvlans)
 
 ## Docker Images
 
