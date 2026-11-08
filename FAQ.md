@@ -33,3 +33,5 @@ If the password is: `my$ecret` it has to be used in docker-compose env var as `m
 
 Statistics can not be synced between the instances managed by adguardhome-sync.
 Adguardhome-sync provides a consolidated statistics dashboard if the API and metrics are enabled.
+
+For a community setup that shows combined statistics and query history in both native AdGuard Home panels, see [this guide](https://github.com/AdguardTeam/AdGuardHome/discussions/8704)
